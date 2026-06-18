@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <!-- 1. 字符编码（防止中文乱码，必须第一行meta） -->
+    <meta charset="UTF-8">
+    <!-- 2. 移动端适配视口 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 3. 网页作者信息 -->
+    <meta name="author" content="你的姓名/班级">
+    <!-- 4. 网站关键词（SEO优化） -->
+    <meta name="keywords" content="智慧生活,智能家居,智能穿戴,智能家电,综合前端网站">
+    <!-- 5. 网站简介（搜索引擎搜索结果展示） -->
+    <meta name="description" content="智慧生活网综合前端网站，使用HTML5语义化标签、CSS3样式、JavaScript交互，包含首页、产品、关于我们、留言模块，展示各类智能硬件产品">
+    <!-- 6. 搜索引擎抓取规则：允许收录页面、跟踪链接 -->
+    <meta name="robots" content="index,follow">
+    <!-- 7. 浏览器兼容：适配IE最新模式 -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- 网页标题 -->
+    <title>智慧生活网 - 首页</title>
+    <!-- 引入外部样式 -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 页头 header -->
+    <header>
+        <div class="container header-wrap">
+            <div class="logo">
+                <img src="images/logo.png" alt="网站Logo">
+                <h1>智慧生活网</h1>
+            </div>
+            <!-- 快速搜索框 -->
+            <div class="search-box">
+                <input type="text" placeholder="请输入搜索关键词...">
+                <button>搜索</button>
+            </div>
+            <!-- 顶部导航 -->
+            <nav class="top-nav">
+                <ul>
+                    <li><a href="index.html" class="active">首页</a></li>
+                    <li><a href="about.html">关于我们</a></li>
+                    <li><a href="#">服务项目</a></li>
+                    <li><a href="#">联系我们</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <!-- 主体区域 -->
+    <div class="container main-wrap">
+        <!-- 侧边导航 aside -->
+        <aside>
+            <!-- 原h3改为h2，修复层级跳跃报错 -->
+            <h2 class="aside-title">产品分类</h2>
+            <nav class="side-nav">
+                <ul>
+                    <li><a href="#">智能家居</a></li>
+                    <li><a href="#">智能穿戴</a></li>
+                    <li><a href="#">智能健康</a></li>
+                    <li><a href="#">智能出行</a></li>
+                    <li><a href="#">智能办公</a></li>
+                </ul>
+            </nav>
+        </aside>
+        <!-- 主内容区 -->
+        <div class="main-content">
+            <!-- 焦点图 轮播图 section：新增h2标题，消除Section lacks heading警告 -->
+            <section class="carousel">
+                <h2 class="section-title">新品轮播</h2>
+                <ul class="carousel-img">
+                    <li class="active"><img src="images/banner1.jpg" alt="轮播图1"></li>
+                    <li><img src="images/banner2.jpg" alt="轮播图2"></li>
+                    <li><img src="images/banner3.jpg" alt="轮播图3"></li>
+                </ul>
+                <!-- 左右切换按钮 -->
+                <button class="carousel-btn prev">&lt;</button>
+                <button class="carousel-btn next">&gt;</button>
+                <!-- 指示点 -->
+                <ul class="dots">
+                    <li class="active"></li>
+                    <li></li>
+                    <li></li>
+                </ul>
+            </section>
+            <!-- 精品推荐 网格布局 section -->
+            <section class="products">
+                <h2 class="section-title">精品推荐</h2>
+                <div class="product-grid">
+                    <!-- 商品1：h4全部替换为h3，修复层级跳跃 -->
+                    <div class="product-card">
+                        <img src="images/product1.jpg" alt="智能台灯">
+                        <div class="product-info">
+                            <h3>护眼智能台灯</h3>
+                            <p class="price">¥199</p>
+                            <a href="#" class="buy-btn">立即购买</a>
+                        </div>
+                    </div>
+                    <!-- 商品2 -->
+                    <div class="product-card">
+                        <img src="images/product2.jpg" alt="智能手环">
+                        <div class="product-info">
+                            <h3>运动智能手环</h3>
+                            <p class="price">¥249</p>
+                            <a href="#" class="buy-btn">立即购买</a>
+                        </div>
+                    </div>
+                    <!-- 商品3 -->
+                    <div class="product-card">
+                        <img src="images/product3.jpg" alt="扫地机器人">
+                        <div class="product-info">
+                            <h3>全自动扫地机器人</h3>
+                            <p class="price">¥1299</p>
+                            <a href="#" class="buy-btn">立即购买</a>
+                        </div>
+                    </div>
+                    <!-- 商品4 -->
+                    <div class="product-card">
+                        <img src="images/product4.jpg" alt="智能音箱">
+                        <div class="product-info">
+                            <h3>AI智能音箱</h3>
+                            <p class="price">¥329</p>
+                            <a href="#" class="buy-btn">立即购买</a>
+                        </div>
+                    </div>
+                    <!-- 商品5 -->
+                    <div class="product-card">
+                        <img src="images/product5.jpg" alt="智能门锁">
+                        <div class="product-info">
+                            <h3>指纹智能门锁</h3>
+                            <p class="price">¥899</p>
+                            <a href="#" class="buy-btn">立即购买</a>
+                        </div>
+                    </div>
+                    <!-- 商品6 -->
+                    <div class="product-card">
+                        <img src="images/product6.jpg" alt="智能保温杯">
+                        <div class="product-info">
+                            <h3>测温智能保温杯</h3>
+                            <p class="price">¥159</p>
+                            <a href="#" class="buy-btn">立即购买</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- 滑动TAB选项卡 section -->
+            <section class="tab">
+                <h2 class="section-title">好物专区</h2>
+                <div class="tab-header">
+                    <div class="tab-item active">热门推荐</div>
+                    <div class="tab-item">新品上架</div>
+                    <div class="tab-item">限时特惠</div>
+                </div>
+                <div class="tab-content">
+                    <!-- 热门推荐 -->
+                    <div class="show">
+                        <ul class="tab-list">
+                            <li>家用智能空气净化器 热销爆款</li>
+                            <li>无线蓝牙耳机 高清降噪</li>
+                            <li>智能电动牙刷 清洁护齿</li>
+                        </ul>
+                    </div>
+                    <!-- 新品上架 -->
+                    <div>
+                        <ul class="tab-list">
+                            <li>新款智能车载记录仪</li>
+                            <li>超薄智能平板 全新上市</li>
+                            <li>多功能智能厨房套装</li>
+                        </ul>
+                    </div>
+                    <!-- 限时特惠 -->
+                    <div>
+                        <ul class="tab-list">
+                            <li>智能插座 限时5折</li>
+                            <li>人体感应夜灯 特价9.9元</li>
+                            <li>智能遥控器 第二件半价</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+    <!-- 在线咨询 浮动窗口 -->
+    <div class="fixed-consult">
+        <div class="consult-box">
+            <div class="close-btn">关闭 ×</div>
+            <h3>在线咨询</h3>
+            <p>客服热线：400-123-4567</p>
+            <p>工作时间：9:00-18:00</p>
+            <p>微信客服：smart_life</p>
+        </div>
+        <button class="consult-btn">咨询</button>
+    </div>
+    <!-- 页脚 footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-wrap">
+                <div class="footer-link">
+                    <a href="index.html">首页</a>
+                    <a href="about.html">关于我们</a>
+                    <a href="#">隐私政策</a>
+                    <a href="#">服务条款</a>
+                </div>
+                <div class="footer-qrcode">
+                    <img src="images/qrcode.png" alt="公众号二维码">
+                    <p>扫码关注公众号</p>
+                </div>
+            </div>
+            <div class="copyright">
+                智慧生活网 © 2026 版权所有 | 地址：XX市XX区科技产业园
+            </div>
+        </div>
+    </footer>
+    <!-- 引入JS脚本 -->
+    <script src="js/main.js"></script>
+</body>
+</html>
